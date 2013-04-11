@@ -1,0 +1,1 @@
+Welcome to the avaje-ebeanorm-server wiki!
