@@ -7,5 +7,5 @@ Welcome to the avaje-ebeanorm-server wiki!
     </dependency>
 
 * [Road Map](https://github.com/ebean-orm/avaje-ebeanorm/wiki/Road-Map)
+* [Logging](https://github.com/ebean-orm/avaje-ebeanorm/wiki/Logging)
 * [Enhancement](https://github.com/ebean-orm/avaje-ebeanorm/wiki/Enhancement)
-
