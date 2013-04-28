@@ -1,5 +1,7 @@
 From version 3.2 EbeanORM uses SLF4J and the logging has changed significantly.
 
+Use the SLF4J logger settings below to get logging output for SQL statements, Transaction Commit and Rollback events as well as Summary level logging on queries, inserts, updates, deletes.
+
 # SQL and bind values
     <logger name="org.avaje.ebean.SQL" level="TRACE"/>
 
