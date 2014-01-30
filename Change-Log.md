@@ -1,4 +1,4 @@
-## 3.3.1
+## 3.3.1 (RC2 released 31 Jan 2014)
 API Changes
 - Removed MetaQueryStatistic 
 - Deprecated QueryListener
