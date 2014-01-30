@@ -1,4 +1,4 @@
-3.3.1
+## 3.3.1
 API Changes
 - Removed MetaQueryStatistic 
 - Deprecated QueryListener
@@ -10,6 +10,9 @@ Refactoring
 - Refactor internals of batch lazy loading and query fetches
 - Refactor of query plan hash - add HashQueryPlan, HashQuery etc
 - Change *ToMany lazy loading to not use the parent entity/table
+
+Major Bugs
+- (#73) Fixed DB Connection pool issue (in Azure Cloud platform with aggressive network timeout)
 
 Bug Fixes and changes
 - Change classPath scan to support searching manifest (maven surefire plugin)
