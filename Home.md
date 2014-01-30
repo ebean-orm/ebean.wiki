@@ -9,6 +9,7 @@ Welcome to the avaje-ebeanorm-server wiki!
 * [Road Map](https://github.com/ebean-orm/avaje-ebeanorm/wiki/Road-Map)
 * [Logging](https://github.com/ebean-orm/avaje-ebeanorm/wiki/Logging)
 * [Enhancement](https://github.com/ebean-orm/avaje-ebeanorm/wiki/Enhancement)
+* [Change Log](https://github.com/ebean-orm/avaje-ebeanorm/wiki/Change-Log)
 
 # Major refactoring in v3.2.1
 Please note that there has been reasonably significant changes in v3.2.1 including change to SLF4J and no longer supporting 'Dynamic Proxies/Dynamic Subclassing' meaning that you MUST use enhancement from 3.2.1 onwards. Please review the 'Road Map' for more details.
