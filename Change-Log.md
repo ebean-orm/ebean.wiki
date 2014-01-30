@@ -1,10 +1,10 @@
 ## 3.3.1 (RC2 released 31 Jan 2014)
 API Changes
-- Removed MetaQueryStatistic 
-- Deprecated QueryListener
+- Removed MetaQueryStatistic, MetaAutoFetchStatistic and MetaAutoFetchTunedQueryInfo
 - Added MetaInfoManager API, MetaObjectGraphNodeStats, MetaQueryPlanOriginCount etc
-- Remove unused Lucene references including Query.UserIndex and associa… 
-- Make Transaction interface extends Closeable (#65)
+- Make Transaction interface extend Closeable
+- Deprecated QueryListener, please use findIterate() or findVisit() instead
+- Remove Query.UserIndex and related methods (unused Lucene references including)
 
 Refactoring
 - Refactor internals of batch lazy loading and query fetches
