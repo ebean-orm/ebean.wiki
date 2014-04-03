@@ -10,7 +10,34 @@ You can use the standard command line mechanism to specify the EbeanORM java age
 
 # Maven build time enhancement
 
+In your maven pom build plugins section you can specify to use the avaje-ebeanorm-mavenenhancer.
 
+Example: 
+
+  <plugins>
+
+      <!-- Build time enhancement -->
+      <plugin>
+        <groupId>org.avaje.ebeanorm</groupId>
+        <artifactId>avaje-ebeanorm-mavenenhancer</artifactId>
+        <version>3.3.2</version>
+        <configuration>
+          <packages>org.test.domain.**</packages>
+          <transformArgs>debug=1</transformArgs>
+        </configuration>
+        
+        <executions>
+          <execution>
+            <id>main</id>
+            <phase>process-classes</phase>
+            <goals>
+              <goal>enhance</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+
+    </plugins>
 # Ant build time enhancement
 
 
