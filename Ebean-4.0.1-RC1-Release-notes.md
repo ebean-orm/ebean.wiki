@@ -1,3 +1,5 @@
+_**27th April 2014**_
+
 avaje-ebeanorm 4.0.1-RC1 has been released.  To use this release you **MUST** use the new agent/mavenenhancer.
 
 ### avaje-ebeanorm 4.0.1-RC1
