@@ -3,22 +3,25 @@ _**27th April 2014**_
 avaje-ebeanorm 4.0.1-RC1 has been released.  To use this release you **MUST** use the new agent/mavenenhancer.
 
 ### avaje-ebeanorm 4.0.1-RC1
+```xml
     <dependency>
       <groupId>org.avaje.ebeanorm</groupId>
       <artifactId>avaje-ebeanorm</artifactId>
       <version>[4.0.1-RC1]</version>
     </dependency>
+```
 
 ### avaje-ebeanorm-agent 4.1.0
-
+```xml
     <dependency>
       <groupId>org.avaje.ebeanorm</groupId>
       <artifactId>avaje-ebeanorm-agent</artifactId>
       <version>[4.1.0]</version>
     </dependency>
+```
 
 ### avaje-ebeanorm-mavenenhancer 4.1.0
-
+```xml
       <!-- Build time enhancement -->
       <plugin>
         <groupId>org.avaje.ebeanorm</groupId>
@@ -29,9 +32,7 @@ avaje-ebeanorm 4.0.1-RC1 has been released.  To use this release you **MUST** us
           <transformArgs>debug=1</transformArgs>
         </configuration>
       </plugin>
-
-
-
+```
 
 
 ### Git Branches
