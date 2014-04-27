@@ -1,7 +1,7 @@
 Welcome to the avaje-ebeanorm-server wiki!
 
 ### Recent Releases
-* [4.0.1-RC Release Notes](https://github.com/ebean-orm/avaje-ebeanorm/wiki/Ebean-4.0.1-RC1-Release-notes)
+* [27th April  -  4.0.1-RC Release Notes](https://github.com/ebean-orm/avaje-ebeanorm/wiki/Ebean-4.0.1-RC1-Release-notes)
 
 
 ### Maven Dependency (3.x)
