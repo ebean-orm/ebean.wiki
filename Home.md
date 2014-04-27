@@ -1,5 +1,7 @@
 Welcome to the avaje-ebeanorm-server wiki!
 
+* [4.0.1-RC Release Notes](https://github.com/ebean-orm/avaje-ebeanorm/wiki/Ebean-4.0.1-RC1-Release-notes)
+
     <dependency>
       <groupId>org.avaje.ebeanorm</groupId>
       <artifactId>avaje-ebeanorm</artifactId>
