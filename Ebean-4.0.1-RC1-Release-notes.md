@@ -11,22 +11,22 @@ avaje-ebeanorm 4.0.1-RC1 has been released.  To use this release you **MUST** us
     </dependency>
 ```
 
-### avaje-ebeanorm-agent 4.1.0
+### avaje-ebeanorm-agent 4.1.2
 ```xml
     <dependency>
       <groupId>org.avaje.ebeanorm</groupId>
       <artifactId>avaje-ebeanorm-agent</artifactId>
-      <version>[4.1.0]</version>
+      <version>[4.1.2]</version>
     </dependency>
 ```
 
-### avaje-ebeanorm-mavenenhancer 4.1.0
+### avaje-ebeanorm-mavenenhancer 4.1.2
 ```xml
       <!-- Build time enhancement -->
       <plugin>
         <groupId>org.avaje.ebeanorm</groupId>
         <artifactId>avaje-ebeanorm-mavenenhancer</artifactId>
-        <version>4.1.0</version>
+        <version>4.1.2</version>
         <configuration>
           <packages>org.test.domain.**</packages>
           <transformArgs>debug=1</transformArgs>
