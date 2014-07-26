@@ -48,7 +48,7 @@ Maven dependency
 <dependency>
     <groupId>org.avaje.ebeanorm</groupId>
     <artifactId>avaje-ebeanorm-agent</artifactId>
-    <version>${ebean.agent.version}</version>
+    <version>4.1.5</version>
 </dependency>
 ```
 And java code
