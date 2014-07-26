@@ -41,5 +41,32 @@ Example:
 # Ant build time enhancement
 
 
+# Java run time enhancement
 
+Maven dependency
+```
+<dependency>
+    <groupId>org.avaje.ebeanorm</groupId>
+    <artifactId>avaje-ebeanorm-agent</artifactId>
+    <version>${ebean.agent.version}</version>
+</dependency>
+```
+And java code
+
+```
+Transformer transformer = new Transformer("", "debug=" + EBEAN_TRANSFORM_LOG_LEVEL);//0-9 -> none - all
+InputStreamTransform streamTransform = new InputStreamTransform(transformer, Ebean.class.getClassLoader());
+InputStream in = new URL("your.class.file.class").openStream();//Or use ASM or Javassist get bytecode and new InputSream eg. in = new ByteArrayInputStream(ctClass.toBytecode());
+byte[] result = null;
+try {
+    result = streamTransform.transform("your.class.name", in);//class must be not loaded by classLoader
+} finally {
+    in.close();
+}
+if (result == null) {
+    throw new CannotCompileException("ebean enhance model fail!");
+}
+defineClass("your.class.name", result, 0, result.length);
+```
+Enjoy Ebean!
  
