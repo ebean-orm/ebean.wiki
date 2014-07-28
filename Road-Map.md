@@ -13,7 +13,7 @@ As at 3 Apr 2014
 * Support direct JSON output from SqlQuery
 
 # General Changes
-* BUGS: Move bugs all over to the built in githuh issue tracker
+* BUGS: Move bugs all over to the built in Github issue tracker
 * DOCS: Move documentation to Github Wiki (and Wikibooks perhaps)?
 
 # Main changes in 3.3.1
